@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>High Plains Electric | Electrical Contractor | Amarillo, TX</title>
+<style>
+  :root { --dark: #111827; --violet: #6d28d9; --gray: #4b5563; --light: #f5f3ff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; }
+  nav { background: var(--dark); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+  .logo { color: #fff; font-size: 1.2rem; font-weight: 900; letter-spacing: 1px; }
+  .logo span { color: #c4b5fd; }
+  nav ul { list-style: none; display: flex; gap: 2rem; }
+  nav a { color: #99aab5; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+  nav a:hover { color: #c4b5fd; }
+  .ncta { background: var(--violet); color: #fff !important; padding: 0.45rem 1.2rem; border-radius: 4px; }
+  .hero { background: linear-gradient(155deg, #060a0e 0%, var(--dark) 60%, #0d001a 100%); color: #fff; padding: 6rem 2rem 5rem; text-align: center; }
+  .hero-tag { display: inline-block; background: rgba(109,40,217,0.15); border: 1px solid var(--violet); color: #c4b5fd; padding: 0.35rem 1.1rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 1.5rem; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; line-height: 1.15; margin-bottom: 1.2rem; }
+  .hero h1 span { color: #c4b5fd; }
+  .hero p { color: #8fa8bb; font-size: 1.1rem; max-width: 620px; margin: 0 auto 2.5rem; line-height: 1.75; }
+  .hbtns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-a { background: var(--violet); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 700; text-decoration: none; }
+  .btn-ol { border: 2px solid rgba(255,255,255,0.2); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 600; text-decoration: none; }
+  .stats { background: var(--violet); display: flex; justify-content: center; gap: 4rem; padding: 1.5rem; flex-wrap: wrap; color: #fff; }
+  .stat-n { font-size: 1.7rem; font-weight: 900; text-align: center; }
+  .stat-l { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.88; text-align: center; }
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .stag { color: var(--violet); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.4rem; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 900; color: var(--dark); margin-bottom: 0.8rem; }
+  .sub { color: var(--gray); line-height: 1.7; margin-bottom: 3rem; max-width: 600px; }
+  .sbg { background: var(--light); }
+  .sg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; }
+  .sc { background: #fff; border-radius: 10px; padding: 2rem; border-top: 4px solid var(--violet); box-shadow: 0 2px 14px rgba(0,0,0,0.06); }
+  .sc-icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
+  .sc h3 { color: var(--dark); font-size: 1.05rem; margin-bottom: 0.5rem; }
+  .sc p { color: var(--gray); font-size: 0.9rem; line-height: 1.6; }
+  .form-bg { background: #fff; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .fi p { color: var(--gray); line-height: 1.7; margin-top: 1rem; }
+  .fi-facts { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
+  .fi-fact { color: var(--gray); font-size: 0.92rem; display: flex; gap: 0.6rem; }
+  .fi-fact::before { content: '→'; color: var(--violet); font-weight: 700; flex-shrink: 0; }
+  form { background: var(--light); border-radius: 12px; padding: 2.5rem; }
+  form h3 { color: var(--dark); margin-bottom: 1.5rem; }
+  .fg { margin-bottom: 1rem; }
+  .fg label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--gray); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.35rem; }
+  .fg input, .fg select, .fg textarea { width: 100%; border: 1.5px solid #cdd; border-radius: 6px; padding: 0.7rem 0.9rem; font-size: 0.95rem; background: #fff; outline: none; transition: border-color 0.2s; }
+  .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--violet); }
+  .fg textarea { height: 85px; resize: vertical; }
+  form button { width: 100%; background: var(--violet); color: #fff; border: none; padding: 0.95rem; border-radius: 6px; font-size: 1rem; font-weight: 700; cursor: pointer; }
+  footer { background: #060a0e; color: #5a7080; padding: 2.5rem 2rem; text-align: center; font-size: 0.85rem; }
+  footer strong { color: #c4b5fd; }
+  @media(max-width:768px){ nav ul{display:none;} .form-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">HIGH PLAINS <span>ELECTRIC</span></div>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact" class="ncta">Call Us</a></li>
+  </ul>
+</nav>
+<section class="hero">
+  <div class="hero-tag">Electrical Contractor — Amarillo, TX</div>
+  <h1>Amarillo Electrical.<br><span>High Plains Powers It.</span></h1>
+  <p>High Plains Electric provides complete electrical services for residential and commercial clients throughout Amarillo and the Texas Panhandle. Licensed, code-compliant, reliable work.</p>
+  <div class="hbtns">
+    <a href="#contact" class="btn-a">Schedule Service</a>
+    <a href="#services" class="btn-ol">Our Services</a>
+  </div>
+</section>
+<div class="stats">
+  <div><div class="stat-n">Amarillo</div><div class="stat-l">TX Based</div></div>
+  <div><div class="stat-n">Electrical</div><div class="stat-l">Contractor</div></div>
+  <div><div class="stat-n">Res & Com</div><div class="stat-l">Licensed</div></div>
+  <div><div class="stat-n">Code</div><div class="stat-l">Compliant</div></div>
+</div>
+<section class="sbg" id="services">
+  <div class="container">
+    <div class="stag">What We Do</div>
+    <h2>Electrical Services</h2>
+    <p class="sub">High Plains Electric delivers reliable electrical repairs, upgrades, and installations for homes and businesses across Amarillo and the Texas Panhandle.</p>
+    <div class="sg">
+      <div class="sc"><div class="sc-icon">⚡</div><h3>Electrical Repairs</h3><p>Wiring repairs, outlet replacements, breaker issues, and troubleshooting for residential and commercial properties.</p></div>
+      <div class="sc"><div class="sc-icon">🔌</div><h3>Panel & Service Upgrades</h3><p>Main panel replacements and service upgrades to meet modern power demands safely.</p></div>
+      <div class="sc"><div class="sc-icon">💡</div><h3>Lighting Installations</h3><p>Interior and exterior lighting, ceiling fans, and fixture upgrades throughout Amarillo.</p></div>
+      <div class="sc"><div class="sc-icon">🏗️</div><h3>Commercial & New Construction</h3><p>Commercial wiring and electrical for new construction and tenant improvements in the Panhandle.</p></div>
+    </div>
+  </div>
+</section>
+<section class="form-bg" id="contact">
+  <div class="container">
+    <div class="form-grid">
+      <div class="fi">
+        <div class="stag">Contact Us</div>
+        <h2>Schedule Electrical Service</h2>
+        <p>Contact High Plains Electric for electrical services in Amarillo and the Texas Panhandle.</p>
+        <div class="fi-facts">
+          <div class="fi-fact">Amarillo, Texas based</div>
+          <div class="fi-fact">Residential & commercial electrical</div>
+          <div class="fi-fact">Repairs, upgrades & new construction</div>
+          <div class="fi-fact">Licensed electricians</div>
+        </div>
+      </div>
+      <form onsubmit="handleSubmit(event)">
+        <h3>Request Electrical Service</h3>
+        <div class="fg"><label>Name</label><input type="text" placeholder="Your full name" required></div>
+        <div class="fg"><label>Company</label><input type="text" placeholder="Company (if commercial)"></div>
+        <div class="fg"><label>Phone</label><input type="tel" placeholder="(806) 555-0100" required></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+        <div class="fg"><label>Service Needed</label>
+          <select>
+            <option>Electrical Repairs</option>
+            <option>Panel & Service Upgrade</option>
+            <option>Lighting Installations</option>
+            <option>Commercial & New Construction</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label>Details</label><textarea placeholder="Issue description, address, urgency..."></textarea></div>
+        <button type="submit">Send Request →</button>
+      </form>
+    </div>
+  </div>
+</section>
+<footer>
+  <strong>HIGH PLAINS ELECTRIC</strong><br>
+  Amarillo, Texas &nbsp;|&nbsp; Electrical Contractor<br><br>
+  <span style="opacity:0.4">© 2026 High Plains Electric. All rights reserved.</span>
+</footer>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = '✓ Request Sent!';
+  btn.style.background = '#5b21b6';
+  btn.disabled = true;
+}
+</script>
+</body>
+</html>
